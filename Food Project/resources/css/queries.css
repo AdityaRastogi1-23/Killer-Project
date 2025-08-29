@@ -1,0 +1,218 @@
+/* ---------- Large Screens (<= 1200px) ---------- */
+@media only screen and (max-width: 1200px) {
+  .hero-text-box {
+    width: 100%;
+    padding: 0 3%;
+    text-align: center;
+  }
+  .row {
+    padding: 0 3%;
+  }
+}
+
+/* ---------- Tablets & Small Laptops (<= 1023px) ---------- */
+@media only screen and (max-width: 1023px) {
+  header {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+  }
+
+  /* Scoped to header only */
+  header .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+  }
+
+  header .logo {
+    height: 80px;
+  }
+
+  header .main-nav {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+  }
+
+  header .main-nav li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 600;
+    transition: color 0.3s;
+  }
+
+  header .main-nav li a:hover {
+    color: #e67e22;
+  }
+
+  header .hero-text-box {
+    text-align: center;
+    margin-top: 10%;
+  }
+
+  header .hero-text-box h1 {
+    font-size: 2.5rem;
+    line-height: 1.1;
+    color: white;
+  }
+
+  .btn {
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    margin: 1rem;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .btn-full {
+    background-color: #e67e22;
+    color: #fff;
+  }
+
+  .btn-ghost {
+    border: 2px solid #e67e22;
+    color: #e67e22;
+  }
+
+  .btn:hover {
+    opacity: 0.9;
+  }
+
+  .long-copy {
+    width: 85%;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  body {
+    font-size: 17px;
+  }
+
+  section {
+    padding: 50px 0;
+  }
+
+  .steps-box {
+    margin-top: 15px;
+  }
+
+  .work-steps {
+    margin-bottom: 35px;
+  }
+
+  .work-steps:last-of-type {
+    margin-bottom: 50px;
+  }
+
+  .app-screen {
+    width: 55%;
+  }
+
+  .icon-small {
+    width: 20px;
+    margin-right: 6px;
+  }
+
+  .city-feature {
+    font-size: 90%;
+  }
+
+  .plan-box {
+    width: 100%;
+    margin: 0 auto 20px;
+  }
+
+  .plan-price {
+    font-size: 220%;
+  }
+
+  .contact-form {
+    width: 85%;
+    margin: 0 auto;
+  }
+}
+
+/* ---------- Mobile Devices (<= 767px) ---------- */
+@media only screen and (max-width: 767px) {
+  body {
+    font-size: 16px;
+  }
+  section {
+    padding: 30px 0;
+  }
+  .row,
+  .hero-text-box {
+    padding: 0 5%;
+    text-align: center;
+  }
+  .col {
+    width: 100%;
+    margin: 0 0 5% 0;
+  }
+  .main-nav {
+    display: none;
+  }
+  .app-screen {
+    width: 70%;
+    margin: 0 auto;
+  }
+  .steps-box:first-child {
+    text-align: center;
+  }
+  .work-steps div {
+    height: 40px;
+    width: 40px;
+    margin-right: 15px;
+    padding: 4px;
+    font-size: 110%;
+  }
+  .work-steps {
+    margin-bottom: 25px;
+  }
+  .work-steps:last-of-type {
+    margin-bottom: 25px;
+  }
+}
+
+/* ---------- Custom breakpoint for 655px ---------- */
+@media only screen and (max-width: 655px) {
+  header .main-nav {
+    display: none; /* remove the nav bar */
+  }
+
+  header .row {
+    justify-content: center; /* center everything in row */
+  }
+
+  header .logo {
+    display: block;
+    margin: 0 auto; /* center logo */
+    height: 70px; /* adjust size if needed */
+  }
+}
+
+
+/* ---------- Extra Small Devices (<= 480px) ---------- */
+@media only screen and (max-width: 480px) {
+  body {
+    font-size: 15px;
+  }
+  section {
+    padding: 20px 0;
+  }
+  .hero-text-box h1 {
+    font-size: 1.6rem;
+  }
+  .btn {
+    padding: 0.7rem 1.4rem;
+    font-size: 0.9rem;
+  }
+  .contact-form {
+    width: 100%;
+    padding: 0 5%;
+  }
+}
